@@ -29,20 +29,31 @@
     "apkUrl": "https://drive.google.com/file/d/1-lBBRy-tgv6HXqNtsYu9HdPNZV_eSq_e/view?usp=drivesdk"
   },
   "clean": {
-    "rev": 24,
-    "versionName": "vh_r24",
+    "rev": 25,
+    "versionName": "vh_r25",
     "minApkRev": 21,
     "apkReady": true,
     "forceApk": true,
     "maintenance": false,
     "deprecatedMsg": "Hiện tại APK này đã không còn được sử dụng. Vui lòng chờ khi có thông báo cập nhật mới!",
     "forcePatch": false,
-    "changelog": "Hiện lại khung trạng thái đệ tử ở tab Linh Căn/Thiên Mệnh/Trang bị/Kỹ năng; chỉnh đúng vị trí chấm đỏ vào vòng tròn bên trái; gộp các bản sửa trước.",
-    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_clean_vh_r24.vhp",
-    "patchSize": 14531124,
-    "patchSha256": "10da3bc54c0944b6bf26afceab49f35c8e1519298b81c310ee19af8a87bbba6c",
+    "changelog": "Bản vh_r25 (gộp tất cả bản sửa trước): sửa lỗi chồng chữ Linh Thú Đang Sinh Sản & Đang mời bạn...; hiện lại tiêu đề Phòng Dưỡng Thú & căn gọn bong bóng Thay đổi; sửa lỗi font sự kiện Điểm Danh Lễ Hội (Điểm danh 7 Ngày / Tặng 20 Rút và toàn bộ 28 sự kiện điểm danh).",
+    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_clean_vh_r25.vhp",
+    "patchSize": 14756468,
+    "patchSha256": "f7f8b3e383c03ee47ac41b71f9cdea5dde8f9aef80e06673b69f56665b64eda3",
     "reboot": false,
-    "patches": [],
+    "patches": [
+      {
+        "rev": 25,
+        "versionName": "vh_r25",
+        "url": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_clean_vh_r25.vhp",
+        "size": 14756468,
+        "sha256": "f7f8b3e383c03ee47ac41b71f9cdea5dde8f9aef80e06673b69f56665b64eda3",
+        "reboot": false,
+        "cumulative": true,
+        "changelog": "Bản vh_r25 (gộp tất cả bản sửa trước): sửa lỗi chồng chữ Linh Thú Đang Sinh Sản & Đang mời bạn...; hiện lại tiêu đề Phòng Dưỡng Thú & căn gọn bong bóng Thay đổi; sửa lỗi font sự kiện Điểm Danh Lễ Hội (Điểm danh 7 Ngày / Tặng 20 Rút và toàn bộ 28 sự kiện điểm danh)."
+      }
+    ],
     "apkUrl": "https://drive.google.com/file/d/1dVcxY9PSbhgfbvevbrEjcciVazJgU76I/view?usp=drivesdk"
   }
 }
