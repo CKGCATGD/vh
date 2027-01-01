@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "mod": {
-    "rev": 81,
-    "versionName": "v8.0",
+    "rev": 82,
+    "versionName": "v8.1",
     "minApkRev": 76,
     "apkReady": true,
     "forceApk": true,
     "maintenance": false,
     "deprecatedMsg": "Hiện tại APK này đã không còn được sử dụng. Vui lòng chờ khi có thông báo cập nhật mới!",
     "forcePatch": false,
-    "changelog": "Phiên bản v8.0 (gộp tất cả bản sửa trước): sửa lỗi chồng chữ Linh Thú Đang Sinh Sản & Đang mời bạn...; hiện lại tiêu đề Phòng Dưỡng Thú & căn gọn bong bóng Thay đổi; sửa lỗi font sự kiện Điểm Danh Lễ Hội (Điểm danh 7 Ngày / Tặng 20 Rút và toàn bộ 28 sự kiện điểm danh); giữ nguyên sửa lưu cài đặt LunaCat Menu.",
-    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v8.0.vhp",
-    "patchSize": 14784676,
-    "patchSha256": "4c044915d228b108962acbe13db4475ce96078f7a508d630e5f5bd7d6f6ce295",
+    "changelog": "Sửa lỗi chữ tiêu đề Đăng Nhập Liền Nhận Quà Lớn! và Ma Vực chinh chiến, Điểm danh tặng quà bị kéo dãn/nén (khôi phục đúng tỷ lệ gốc VN 580x120 và 700x120).",
+    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v8.1.vhp",
+    "patchSize": 3885284,
+    "patchSha256": "e86430c8118562faa8173a3e521c0eba8111b9561e596048729ec99e433fadf6",
     "reboot": false,
     "patches": [
       {
@@ -24,6 +24,16 @@
         "reboot": false,
         "cumulative": true,
         "changelog": "Phiên bản v8.0 (gộp tất cả bản sửa trước): sửa lỗi chồng chữ Linh Thú Đang Sinh Sản & Đang mời bạn...; hiện lại tiêu đề Phòng Dưỡng Thú & căn gọn bong bóng Thay đổi; sửa lỗi font sự kiện Điểm Danh Lễ Hội (Điểm danh 7 Ngày / Tặng 20 Rút và toàn bộ 28 sự kiện điểm danh); giữ nguyên sửa lưu cài đặt LunaCat Menu."
+      },
+      {
+        "rev": 82,
+        "versionName": "v8.1",
+        "url": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v8.1.vhp",
+        "size": 3885284,
+        "sha256": "e86430c8118562faa8173a3e521c0eba8111b9561e596048729ec99e433fadf6",
+        "reboot": false,
+        "cumulative": false,
+        "changelog": "Sửa lỗi chữ tiêu đề Đăng Nhập Liền Nhận Quà Lớn! và Ma Vực chinh chiến, Điểm danh tặng quà bị kéo dãn/nén (khôi phục đúng tỷ lệ gốc VN 580x120 và 700x120)."
       }
     ],
     "apkUrl": "https://drive.google.com/file/d/1-lBBRy-tgv6HXqNtsYu9HdPNZV_eSq_e/view?usp=drivesdk"
