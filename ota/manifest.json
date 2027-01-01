@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "mod": {
-    "rev": 83,
-    "versionName": "v8.2",
+    "rev": 84,
+    "versionName": "v8.3",
     "minApkRev": 76,
     "apkReady": true,
     "forceApk": true,
     "maintenance": false,
     "deprecatedMsg": "Hiện tại APK này đã không còn được sử dụng. Vui lòng chờ khi có thông báo cập nhật mới!",
     "forcePatch": false,
-    "changelog": "Nới rộng & tự co chữ hộp thoại cập nhật OTA không bị tràn.",
-    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v8.2.vhp",
-    "patchSize": 133524,
-    "patchSha256": "37692d726d9b30e1a253c3e4d583408a3b9f3f0ae3c10a5eefb5feba87bdb3ea",
+    "changelog": "Hiển thị đúng phiên bản OTA, sửa nút thoát & tự co hộp thoại.",
+    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v8.3.vhp",
+    "patchSize": 134772,
+    "patchSha256": "bbb54fc3bfbaf97ae7bb17e37a6ac3a95899f1e4198e01aba87cd853d0d6c1a1",
     "reboot": true,
     "patches": [
       {
@@ -36,14 +36,14 @@
         "changelog": "Sửa chữ tiêu đề Đăng Nhập Liền bị kéo dãn."
       },
       {
-        "rev": 83,
-        "versionName": "v8.2",
-        "url": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v8.2.vhp",
-        "size": 133524,
-        "sha256": "37692d726d9b30e1a253c3e4d583408a3b9f3f0ae3c10a5eefb5feba87bdb3ea",
+        "rev": 84,
+        "versionName": "v8.3",
+        "url": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v8.3.vhp",
+        "size": 134772,
+        "sha256": "bbb54fc3bfbaf97ae7bb17e37a6ac3a95899f1e4198e01aba87cd853d0d6c1a1",
         "reboot": true,
         "cumulative": false,
-        "changelog": "Nới rộng & tự co chữ hộp thoại cập nhật OTA không bị tràn."
+        "changelog": "Hiển thị đúng phiên bản OTA, sửa nút thoát & tự co hộp thoại."
       }
     ],
     "apkUrl": "https://drive.google.com/file/d/1-lBBRy-tgv6HXqNtsYu9HdPNZV_eSq_e/view?usp=drivesdk"
@@ -82,16 +82,6 @@
         "reboot": false,
         "cumulative": false,
         "changelog": "Sửa chữ tiêu đề Đăng Nhập Liền bị kéo dãn."
-      },
-      {
-        "rev": 27,
-        "versionName": "vh_r27",
-        "url": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_clean_vh_r27.vhp",
-        "size": 105332,
-        "sha256": "1ba787921ea08c6a3019bb86b4320426c69aa95a0af6387323e5ef192c356a40",
-        "reboot": true,
-        "cumulative": false,
-        "changelog": "Nới rộng & tự co chữ hộp thoại cập nhật OTA không bị tràn."
       }
     ],
     "apkUrl": "https://drive.google.com/file/d/1dVcxY9PSbhgfbvevbrEjcciVazJgU76I/view?usp=drivesdk"
