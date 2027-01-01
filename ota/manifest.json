@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "mod": {
+    "rev": 76,
+    "versionName": "v7.6",
+    "minApkRev": 76,
+    "apkReady": true,
+    "forceApk": true,
+    "maintenance": false,
+    "deprecatedMsg": "Hiện tại APK này đã không còn được sử dụng. Vui lòng chờ khi có thông báo cập nhật mới!",
+    "forcePatch": false,
+    "changelog": "Tích hợp hệ thống tự cập nhật OTA trong game.",
+    "patchUrl": "",
+    "patchSize": 0,
+    "patchSha256": "",
+    "reboot": false,
+    "patches": [],
+    "apkUrl": "https://drive.google.com/file/d/1-lBBRy-tgv6HXqNtsYu9HdPNZV_eSq_e/view?usp=drivesdk"
+  },
+  "clean": {
+    "rev": 21,
+    "versionName": "vh_r21",
+    "minApkRev": 21,
+    "apkReady": true,
+    "forceApk": true,
+    "maintenance": false,
+    "deprecatedMsg": "Hiện tại APK này đã không còn được sử dụng. Vui lòng chờ khi có thông báo cập nhật mới!",
+    "forcePatch": false,
+    "changelog": "Tích hợp hệ thống tự cập nhật OTA trong game.",
+    "patchUrl": "",
+    "patchSize": 0,
+    "patchSha256": "",
+    "reboot": false,
+    "patches": [],
+    "apkUrl": "https://drive.google.com/file/d/1dVcxY9PSbhgfbvevbrEjcciVazJgU76I/view?usp=drivesdk"
+  }
+}
