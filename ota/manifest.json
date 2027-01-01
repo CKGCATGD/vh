@@ -29,20 +29,31 @@
     "apkUrl": "https://drive.google.com/file/d/1-lBBRy-tgv6HXqNtsYu9HdPNZV_eSq_e/view?usp=drivesdk"
   },
   "clean": {
-    "rev": 21,
-    "versionName": "vh_r21",
+    "rev": 22,
+    "versionName": "vh_r22",
     "minApkRev": 21,
     "apkReady": true,
     "forceApk": true,
     "maintenance": false,
     "deprecatedMsg": "Hiện tại APK này đã không còn được sử dụng. Vui lòng chờ khi có thông báo cập nhật mới!",
     "forcePatch": false,
-    "changelog": "Tích hợp hệ thống tự cập nhật OTA trong game.",
-    "patchUrl": "",
-    "patchSize": 0,
-    "patchSha256": "",
+    "changelog": "Tăng cỡ chữ thẻ Đặc Chất trong mục Thuộc tính.",
+    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_clean_vh_r22.vhp",
+    "patchSize": 18916,
+    "patchSha256": "cf607e5ad68fd2dabf0d6f663b8e8ac72c33347e9894e22af7e43ca321fc9e56",
     "reboot": false,
-    "patches": [],
+    "patches": [
+      {
+        "rev": 22,
+        "versionName": "vh_r22",
+        "url": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_clean_vh_r22.vhp",
+        "size": 18916,
+        "sha256": "cf607e5ad68fd2dabf0d6f663b8e8ac72c33347e9894e22af7e43ca321fc9e56",
+        "reboot": false,
+        "cumulative": true,
+        "changelog": "Tăng cỡ chữ thẻ Đặc Chất trong mục Thuộc tính."
+      }
+    ],
     "apkUrl": "https://drive.google.com/file/d/1dVcxY9PSbhgfbvevbrEjcciVazJgU76I/view?usp=drivesdk"
   }
 }
