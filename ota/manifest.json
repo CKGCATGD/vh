@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "mod": {
-    "rev": 78,
-    "versionName": "v7.8",
+    "rev": 79,
+    "versionName": "v7.9",
     "minApkRev": 76,
     "apkReady": true,
     "forceApk": true,
     "maintenance": false,
     "deprecatedMsg": "Hiện tại APK này đã không còn được sử dụng. Vui lòng chờ khi có thông báo cập nhật mới!",
     "forcePatch": false,
-    "changelog": "Sửa lỗi khung trạng thái đệ tử (uirole) bị kéo vuông; vẽ lại chữ Trận pháp Phục Hy nổi phía trước; gộp sửa cỡ chữ Đặc Chất & tối ưu Lua.",
-    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v7.8.vhp",
-    "patchSize": 14557236,
-    "patchSha256": "f1b8b8daafb317635732bb96593ce5f7c27314137e32cead07972a9d54065cb6",
+    "changelog": "Hiện lại khung trạng thái đệ tử ở tab Linh Căn/Thiên Mệnh/Trang bị/Kỹ năng; chỉnh đúng vị trí chấm đỏ vào vòng tròn bên trái; gộp các bản sửa trước.",
+    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v7.9.vhp",
+    "patchSize": 14557460,
+    "patchSha256": "b045110dfcafa16fc0add43c581de9453603391f8144d46d922fd3769971fab4",
     "reboot": false,
     "patches": [
       {
@@ -34,6 +34,16 @@
         "reboot": false,
         "cumulative": true,
         "changelog": "Sửa lỗi khung trạng thái đệ tử (uirole) bị kéo vuông; vẽ lại chữ Trận pháp Phục Hy nổi phía trước; gộp sửa cỡ chữ Đặc Chất & tối ưu Lua."
+      },
+      {
+        "rev": 79,
+        "versionName": "v7.9",
+        "url": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v7.9.vhp",
+        "size": 14557460,
+        "sha256": "b045110dfcafa16fc0add43c581de9453603391f8144d46d922fd3769971fab4",
+        "reboot": false,
+        "cumulative": true,
+        "changelog": "Hiện lại khung trạng thái đệ tử ở tab Linh Căn/Thiên Mệnh/Trang bị/Kỹ năng; chỉnh đúng vị trí chấm đỏ vào vòng tròn bên trái; gộp các bản sửa trước."
       }
     ],
     "apkUrl": "https://drive.google.com/file/d/1-lBBRy-tgv6HXqNtsYu9HdPNZV_eSq_e/view?usp=drivesdk"
