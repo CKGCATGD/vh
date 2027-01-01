@@ -1,20 +1,31 @@
 {
   "schema": 1,
   "mod": {
-    "rev": 76,
-    "versionName": "v7.6",
+    "rev": 77,
+    "versionName": "v7.7",
     "minApkRev": 76,
     "apkReady": true,
     "forceApk": true,
     "maintenance": false,
     "deprecatedMsg": "Hiện tại APK này đã không còn được sử dụng. Vui lòng chờ khi có thông báo cập nhật mới!",
     "forcePatch": false,
-    "changelog": "Tích hợp hệ thống tự cập nhật OTA trong game.",
-    "patchUrl": "",
-    "patchSize": 0,
-    "patchSha256": "",
+    "changelog": "Tăng cỡ chữ thẻ Đặc Chất trong mục Thuộc tính; tối ưu giảm lag Lua lúc mới mở game.",
+    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v7.7.vhp",
+    "patchSize": 45252,
+    "patchSha256": "704a6819eaaa90fcedf5be7063de0f59ce32987081df96aab9d7b2f27769957b",
     "reboot": false,
-    "patches": [],
+    "patches": [
+      {
+        "rev": 77,
+        "versionName": "v7.7",
+        "url": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v7.7.vhp",
+        "size": 45252,
+        "sha256": "704a6819eaaa90fcedf5be7063de0f59ce32987081df96aab9d7b2f27769957b",
+        "reboot": false,
+        "cumulative": true,
+        "changelog": "Tăng cỡ chữ thẻ Đặc Chất trong mục Thuộc tính; tối ưu giảm lag Lua lúc mới mở game."
+      }
+    ],
     "apkUrl": "https://drive.google.com/file/d/1-lBBRy-tgv6HXqNtsYu9HdPNZV_eSq_e/view?usp=drivesdk"
   },
   "clean": {
