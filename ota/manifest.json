@@ -49,19 +49,19 @@
     "apkUrl": "https://drive.google.com/file/d/1-lBBRy-tgv6HXqNtsYu9HdPNZV_eSq_e/view?usp=drivesdk"
   },
   "clean": {
-    "rev": 26,
-    "versionName": "vh_r26",
+    "rev": 27,
+    "versionName": "vh_r27",
     "minApkRev": 21,
     "apkReady": true,
     "forceApk": true,
     "maintenance": false,
     "deprecatedMsg": "Hiện tại APK này đã không còn được sử dụng. Vui lòng chờ khi có thông báo cập nhật mới!",
     "forcePatch": false,
-    "changelog": "Sửa lỗi chữ tiêu đề Đăng Nhập Liền Nhận Quà Lớn! và Ma Vực chinh chiến, Điểm danh tặng quà bị kéo dãn/nén (khôi phục đúng tỷ lệ gốc VN 580x120 và 700x120).",
-    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_clean_vh_r26.vhp",
-    "patchSize": 3857076,
-    "patchSha256": "8dc73c2d6cd7cd3ab50efae88aef2dc73e17466027d92e31dffaa2ddf7d2eb37",
-    "reboot": false,
+    "changelog": "Nới rộng & tự co chữ hộp thoại cập nhật OTA không bị tràn.",
+    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_clean_vh_r27.vhp",
+    "patchSize": 105332,
+    "patchSha256": "1ba787921ea08c6a3019bb86b4320426c69aa95a0af6387323e5ef192c356a40",
+    "reboot": true,
     "patches": [
       {
         "rev": 25,
@@ -82,6 +82,16 @@
         "reboot": false,
         "cumulative": false,
         "changelog": "Sửa chữ tiêu đề Đăng Nhập Liền bị kéo dãn."
+      },
+      {
+        "rev": 27,
+        "versionName": "vh_r27",
+        "url": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_clean_vh_r27.vhp",
+        "size": 105332,
+        "sha256": "1ba787921ea08c6a3019bb86b4320426c69aa95a0af6387323e5ef192c356a40",
+        "reboot": true,
+        "cumulative": false,
+        "changelog": "Nới rộng & tự co chữ hộp thoại cập nhật OTA không bị tràn."
       }
     ],
     "apkUrl": "https://drive.google.com/file/d/1dVcxY9PSbhgfbvevbrEjcciVazJgU76I/view?usp=drivesdk"
