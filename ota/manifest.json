@@ -49,18 +49,18 @@
     "apkUrl": "https://drive.google.com/file/d/1-lBBRy-tgv6HXqNtsYu9HdPNZV_eSq_e/view?usp=drivesdk"
   },
   "clean": {
-    "rev": 23,
-    "versionName": "vh_r23",
+    "rev": 24,
+    "versionName": "vh_r24",
     "minApkRev": 21,
     "apkReady": true,
     "forceApk": true,
     "maintenance": false,
     "deprecatedMsg": "Hiện tại APK này đã không còn được sử dụng. Vui lòng chờ khi có thông báo cập nhật mới!",
     "forcePatch": false,
-    "changelog": "Sửa lỗi khung trạng thái đệ tử (uirole) bị kéo vuông; vẽ lại chữ Trận pháp Phục Hy nổi phía trước; gộp sửa cỡ chữ Đặc Chất.",
-    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_clean_vh_r23.vhp",
-    "patchSize": 14530900,
-    "patchSha256": "aa16bfee5c0612008300fff75105219b478d7788c67d670e77b80d00822846c9",
+    "changelog": "Hiện lại khung trạng thái đệ tử ở tab Linh Căn/Thiên Mệnh/Trang bị/Kỹ năng; chỉnh đúng vị trí chấm đỏ vào vòng tròn bên trái; gộp các bản sửa trước.",
+    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_clean_vh_r24.vhp",
+    "patchSize": 14531124,
+    "patchSha256": "10da3bc54c0944b6bf26afceab49f35c8e1519298b81c310ee19af8a87bbba6c",
     "reboot": false,
     "patches": [
       {
@@ -82,6 +82,16 @@
         "reboot": false,
         "cumulative": true,
         "changelog": "Sửa lỗi khung trạng thái đệ tử (uirole) bị kéo vuông; vẽ lại chữ Trận pháp Phục Hy nổi phía trước; gộp sửa cỡ chữ Đặc Chất."
+      },
+      {
+        "rev": 24,
+        "versionName": "vh_r24",
+        "url": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_clean_vh_r24.vhp",
+        "size": 14531124,
+        "sha256": "10da3bc54c0944b6bf26afceab49f35c8e1519298b81c310ee19af8a87bbba6c",
+        "reboot": false,
+        "cumulative": true,
+        "changelog": "Hiện lại khung trạng thái đệ tử ở tab Linh Căn/Thiên Mệnh/Trang bị/Kỹ năng; chỉnh đúng vị trí chấm đỏ vào vòng tròn bên trái; gộp các bản sửa trước."
       }
     ],
     "apkUrl": "https://drive.google.com/file/d/1dVcxY9PSbhgfbvevbrEjcciVazJgU76I/view?usp=drivesdk"
