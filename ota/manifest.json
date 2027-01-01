@@ -1,40 +1,20 @@
 {
   "schema": 1,
   "mod": {
-    "rev": 79,
-    "versionName": "v7.9",
+    "rev": 80,
+    "versionName": "v7.10",
     "minApkRev": 76,
     "apkReady": true,
     "forceApk": true,
     "maintenance": false,
     "deprecatedMsg": "Hiện tại APK này đã không còn được sử dụng. Vui lòng chờ khi có thông báo cập nhật mới!",
     "forcePatch": false,
-    "changelog": "Hiện lại khung trạng thái đệ tử ở tab Linh Căn/Thiên Mệnh/Trang bị/Kỹ năng; chỉnh đúng vị trí chấm đỏ vào vòng tròn bên trái; gộp các bản sửa trước.",
-    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v7.9.vhp",
-    "patchSize": 14557460,
-    "patchSha256": "b045110dfcafa16fc0add43c581de9453603391f8144d46d922fd3769971fab4",
+    "changelog": "Sửa lỗi thoát game vào lại bị reset cài đặt LunaCat Menu (lưu trực tiếp ra file lunacat_menu_cfg.txt): giữ nguyên cài đặt Đồ họa, Tốc độ, Bỏ hội thoại, Tự Goto, Bí Cảnh, Tab đang mở và vị trí nút kéo.",
+    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v7.10.vhp",
+    "patchSize": 28260,
+    "patchSha256": "3a579c1bc4a95226c95fe855ef3a7710065aa5068c0158f332ec095d511759de",
     "reboot": false,
     "patches": [
-      {
-        "rev": 77,
-        "versionName": "v7.7",
-        "url": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v7.7.vhp",
-        "size": 45252,
-        "sha256": "704a6819eaaa90fcedf5be7063de0f59ce32987081df96aab9d7b2f27769957b",
-        "reboot": false,
-        "cumulative": true,
-        "changelog": "Tăng cỡ chữ thẻ Đặc Chất trong mục Thuộc tính; tối ưu giảm lag Lua lúc mới mở game."
-      },
-      {
-        "rev": 78,
-        "versionName": "v7.8",
-        "url": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v7.8.vhp",
-        "size": 14557236,
-        "sha256": "f1b8b8daafb317635732bb96593ce5f7c27314137e32cead07972a9d54065cb6",
-        "reboot": false,
-        "cumulative": true,
-        "changelog": "Sửa lỗi khung trạng thái đệ tử (uirole) bị kéo vuông; vẽ lại chữ Trận pháp Phục Hy nổi phía trước; gộp sửa cỡ chữ Đặc Chất & tối ưu Lua."
-      },
       {
         "rev": 79,
         "versionName": "v7.9",
@@ -44,6 +24,16 @@
         "reboot": false,
         "cumulative": true,
         "changelog": "Hiện lại khung trạng thái đệ tử ở tab Linh Căn/Thiên Mệnh/Trang bị/Kỹ năng; chỉnh đúng vị trí chấm đỏ vào vòng tròn bên trái; gộp các bản sửa trước."
+      },
+      {
+        "rev": 80,
+        "versionName": "v7.10",
+        "url": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v7.10.vhp",
+        "size": 28260,
+        "sha256": "3a579c1bc4a95226c95fe855ef3a7710065aa5068c0158f332ec095d511759de",
+        "reboot": false,
+        "cumulative": false,
+        "changelog": "Sửa lỗi thoát game vào lại bị reset cài đặt LunaCat Menu (lưu trực tiếp ra file lunacat_menu_cfg.txt): giữ nguyên cài đặt Đồ họa, Tốc độ, Bỏ hội thoại, Tự Goto, Bí Cảnh, Tab đang mở và vị trí nút kéo."
       }
     ],
     "apkUrl": "https://drive.google.com/file/d/1-lBBRy-tgv6HXqNtsYu9HdPNZV_eSq_e/view?usp=drivesdk"
