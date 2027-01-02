@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "mod": {
-    "rev": 89,
-    "versionName": "v8.8",
+    "rev": 90,
+    "versionName": "v8.9",
     "minApkRev": 76,
     "apkReady": true,
     "forceApk": true,
     "maintenance": false,
     "deprecatedMsg": "Hiện tại APK này đã không còn được sử dụng. Vui lòng chờ khi có thông báo cập nhật mới!",
     "forcePatch": false,
-    "changelog": "Sửa toàn bộ icon sự kiện bị kéo giãn/bóp méo (Trúc Tiên Đài, Bảng Vấn Đỉnh, Chiến Tranh Tiên Minh, Đại Điện Tiên Minh, Đối chiến...) về đúng tỷ lệ gốc VN (ASTC 6x6) và bật preserveAspect + BestFit chống tràn chữ cho nút sự kiện.",
-    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v8.8.vhp",
-    "patchSize": 2884884,
-    "patchSha256": "0114a06c27d083691720eda437c9e57faf990d7f68706300b4b5c3f54197a5b6",
+    "changelog": "Thêm Tab Sự Kiện (5 tab) trên LunaCat Menu: nút 1 chạm 'Nhận Hết Đồ Free Ngay' + công tắc Auto định kỳ 60s + 4 nhóm độc lập (Điểm danh & Gói 0đ, Nhiệm vụ/Mốc/Chiến Lệnh Free, Phúc Lợi/Tiệm 0đ/7 Ngày, Quay Gacha Free). An toàn 100%, không tiêu Ngọc hay nạp.",
+    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v8.9.vhp",
+    "patchSize": 37236,
+    "patchSha256": "19f76a010a94b34c0beded6230bd5bf6ea8aa4a02818bb8798970a4d9198585e",
     "reboot": false,
     "patches": [
       {
@@ -84,6 +84,16 @@
         "reboot": false,
         "cumulative": false,
         "changelog": "Sửa toàn bộ icon sự kiện bị kéo giãn/bóp méo (Trúc Tiên Đài, Bảng Vấn Đỉnh, Chiến Tranh Tiên Minh, Đại Điện Tiên Minh, Đối chiến...) về đúng tỷ lệ gốc VN (ASTC 6x6) và bật preserveAspect + BestFit chống tràn chữ cho nút sự kiện."
+      },
+      {
+        "rev": 90,
+        "versionName": "v8.9",
+        "url": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v8.9.vhp",
+        "size": 37236,
+        "sha256": "19f76a010a94b34c0beded6230bd5bf6ea8aa4a02818bb8798970a4d9198585e",
+        "reboot": false,
+        "cumulative": false,
+        "changelog": "Thêm Tab Sự Kiện (5 tab) trên LunaCat Menu: nút 1 chạm 'Nhận Hết Đồ Free Ngay' + công tắc Auto định kỳ 60s + 4 nhóm độc lập (Điểm danh & Gói 0đ, Nhiệm vụ/Mốc/Chiến Lệnh Free, Phúc Lợi/Tiệm 0đ/7 Ngày, Quay Gacha Free). An toàn 100%, không tiêu Ngọc hay nạp."
       }
     ],
     "apkUrl": "https://drive.google.com/file/d/1-lBBRy-tgv6HXqNtsYu9HdPNZV_eSq_e/view?usp=drivesdk"
