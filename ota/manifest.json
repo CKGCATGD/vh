@@ -79,18 +79,18 @@
     "apkUrl": "https://drive.google.com/file/d/1-lBBRy-tgv6HXqNtsYu9HdPNZV_eSq_e/view?usp=drivesdk"
   },
   "clean": {
-    "rev": 31,
-    "versionName": "vh_r31",
+    "rev": 32,
+    "versionName": "vh_r32",
     "minApkRev": 21,
     "apkReady": true,
     "forceApk": true,
     "maintenance": false,
     "deprecatedMsg": "Hiện tại APK này đã không còn được sử dụng. Vui lòng chờ khi có thông báo cập nhật mới!",
     "forcePatch": false,
-    "changelog": "Đổi nút <Chuyển đổi>, dịch Tiếng Việt Thông báo & màn hình đăng nhập.",
-    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_clean_vh_r31.vhp",
-    "patchSize": 13623812,
-    "patchSha256": "5c1f35073b5bc3a4eb73d241c638365e8e0b47f859cdb8f32aec5e931c16ff83",
+    "changelog": "Dịch trọn bộ 115 bảng gameplay còn thiếu trong data.ab (Đạp Thiên Hành, Linh Mạch, Kỹ Năng, Cổ Bảo, Vật Phẩm...).",
+    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_clean_vh_r32.vhp",
+    "patchSize": 13840564,
+    "patchSha256": "e9eee80fb051bfbba7012cd3b003bb530cd83e6a7e83f1ebc04f9b6851c486e2",
     "reboot": false,
     "patches": [
       {
@@ -142,6 +142,16 @@
         "reboot": false,
         "cumulative": false,
         "changelog": "Đổi nút <Chuyển đổi>, dịch Tiếng Việt Thông báo & màn hình đăng nhập."
+      },
+      {
+        "rev": 32,
+        "versionName": "vh_r32",
+        "url": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_clean_vh_r32.vhp",
+        "size": 13840564,
+        "sha256": "e9eee80fb051bfbba7012cd3b003bb530cd83e6a7e83f1ebc04f9b6851c486e2",
+        "reboot": false,
+        "cumulative": false,
+        "changelog": "Dịch trọn bộ 115 bảng gameplay còn thiếu trong data.ab (Đạp Thiên Hành, Linh Mạch, Kỹ Năng, Cổ Bảo, Vật Phẩm...)."
       }
     ],
     "apkUrl": "https://drive.google.com/file/d/1dVcxY9PSbhgfbvevbrEjcciVazJgU76I/view?usp=drivesdk"
