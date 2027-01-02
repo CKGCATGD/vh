@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "mod": {
-    "rev": 92,
-    "versionName": "v8.9",
+    "rev": 93,
+    "versionName": "v9.0",
     "minApkRev": 76,
     "apkReady": true,
     "forceApk": true,
     "maintenance": false,
     "deprecatedMsg": "Hiện tại APK này đã không còn được sử dụng. Vui lòng chờ khi có thông báo cập nhật mới!",
     "forcePatch": false,
-    "changelog": "Thêm Tab Sự Kiện (nhận hết đồ free 1 chạm + auto 60s + 4 nhóm an toàn) & phóng to giao diện LunaCat Menu (640x596) + Mini-Bar dễ nhìn, dễ bấm.",
-    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v8.9.vhp",
-    "patchSize": 37364,
-    "patchSha256": "a6ffa3600bd6b530217a0fa6ec767c16fd9d7b9a46e9a4cbad7406c8449d8d92",
+    "changelog": "Thêm nút 1 chạm 'Nhận Tất Cả Item Trên Map' trên Tab Chung (tự nhặt rương/đồ lặt vặt/Thảo Linh Tông Môn, điểm thu thập Thế Giới không bị quái chặn & tài nguyên nhặt trực tiếp Tiên Giới).",
+    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v9.0.vhp",
+    "patchSize": 40164,
+    "patchSha256": "8645f9c7442e6a58ba54531cd4d4d38eb2f607b195ed9cbfad4385f84e2b7d85",
     "reboot": false,
     "patches": [
       {
@@ -94,6 +94,16 @@
         "reboot": false,
         "cumulative": false,
         "changelog": "Thêm Tab Sự Kiện (nhận hết đồ free 1 chạm + auto 60s + 4 nhóm an toàn) & phóng to giao diện LunaCat Menu (640x596) + Mini-Bar dễ nhìn, dễ bấm."
+      },
+      {
+        "rev": 93,
+        "versionName": "v9.0",
+        "url": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v9.0.vhp",
+        "size": 40164,
+        "sha256": "8645f9c7442e6a58ba54531cd4d4d38eb2f607b195ed9cbfad4385f84e2b7d85",
+        "reboot": false,
+        "cumulative": false,
+        "changelog": "Thêm nút 1 chạm 'Nhận Tất Cả Item Trên Map' trên Tab Chung (tự nhặt rương/đồ lặt vặt/Thảo Linh Tông Môn, điểm thu thập Thế Giới không bị quái chặn & tài nguyên nhặt trực tiếp Tiên Giới)."
       }
     ],
     "apkUrl": "https://drive.google.com/file/d/1-lBBRy-tgv6HXqNtsYu9HdPNZV_eSq_e/view?usp=drivesdk"
