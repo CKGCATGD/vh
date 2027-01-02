@@ -59,18 +59,18 @@
     "apkUrl": "https://drive.google.com/file/d/1-lBBRy-tgv6HXqNtsYu9HdPNZV_eSq_e/view?usp=drivesdk"
   },
   "clean": {
-    "rev": 28,
-    "versionName": "vh_r28",
+    "rev": 29,
+    "versionName": "vh_r29",
     "minApkRev": 21,
     "apkReady": true,
     "forceApk": true,
     "maintenance": false,
     "deprecatedMsg": "Hiện tại APK này đã không còn được sử dụng. Vui lòng chờ khi có thông báo cập nhật mới!",
     "forcePatch": false,
-    "changelog": "Hiển thị đúng phiên bản OTA, sửa nút thoát & tự co hộp thoại.",
-    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_clean_vh_r28.vhp",
-    "patchSize": 106548,
-    "patchSha256": "136bbc40aacf98519e03db0ac55eb77daeff640cde9f7d7d6ecb32e8d2f6582d",
+    "changelog": "Đồng bộ font chữ auto-dịch sang UTM Cafeta VN & chống tràn tên Tiên Minh.",
+    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_clean_vh_r29.vhp",
+    "patchSize": 2718996,
+    "patchSha256": "ea29d887b1577b4f665cf2fe4ef3c91120c2029c4b371a9e4e5be8f44d0b7ea0",
     "reboot": true,
     "patches": [
       {
@@ -102,6 +102,16 @@
         "reboot": true,
         "cumulative": false,
         "changelog": "Hiển thị đúng phiên bản OTA, sửa nút thoát & tự co hộp thoại."
+      },
+      {
+        "rev": 29,
+        "versionName": "vh_r29",
+        "url": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_clean_vh_r29.vhp",
+        "size": 2718996,
+        "sha256": "ea29d887b1577b4f665cf2fe4ef3c91120c2029c4b371a9e4e5be8f44d0b7ea0",
+        "reboot": true,
+        "cumulative": false,
+        "changelog": "Đồng bộ font chữ auto-dịch sang UTM Cafeta VN & chống tràn tên Tiên Minh."
       }
     ],
     "apkUrl": "https://drive.google.com/file/d/1dVcxY9PSbhgfbvevbrEjcciVazJgU76I/view?usp=drivesdk"
