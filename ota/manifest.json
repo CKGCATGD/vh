@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "mod": {
-    "rev": 93,
-    "versionName": "v9.0",
+    "rev": 94,
+    "versionName": "v9.1",
     "minApkRev": 76,
     "apkReady": true,
     "forceApk": true,
     "maintenance": false,
     "deprecatedMsg": "Hiện tại APK này đã không còn được sử dụng. Vui lòng chờ khi có thông báo cập nhật mới!",
     "forcePatch": false,
-    "changelog": "Thêm nút 1 chạm 'Nhận Tất Cả Item Trên Map' trên Tab Chung (tự nhặt rương/đồ lặt vặt/Thảo Linh Tông Môn, điểm thu thập Thế Giới không bị quái chặn & tài nguyên nhặt trực tiếp Tiên Giới).",
-    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v9.0.vhp",
-    "patchSize": 40164,
-    "patchSha256": "8645f9c7442e6a58ba54531cd4d4d38eb2f607b195ed9cbfad4385f84e2b7d85",
-    "reboot": false,
+    "changelog": "Auto Nhận hỗ trợ trọn bộ Tiên Đồ (Thành Tựu, Tông Môn, Phi Thăng, Tiên Chức) + auto Tăng Cấp Thần Thạch; sửa chữ 'Hoạch Đắc' khi nhận vật phẩm thành 'Nhận được'.",
+    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v9.1.vhp",
+    "patchSize": 89028,
+    "patchSha256": "e9e91906bae945c8dfcf5abfcfe9896ba6fdfd3af7555f73f67785de9c91cfb4",
+    "reboot": true,
     "patches": [
       {
         "rev": 81,
@@ -104,6 +104,16 @@
         "reboot": false,
         "cumulative": false,
         "changelog": "Thêm nút 1 chạm 'Nhận Tất Cả Item Trên Map' trên Tab Chung (tự nhặt rương/đồ lặt vặt/Thảo Linh Tông Môn, điểm thu thập Thế Giới không bị quái chặn & tài nguyên nhặt trực tiếp Tiên Giới)."
+      },
+      {
+        "rev": 94,
+        "versionName": "v9.1",
+        "url": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v9.1.vhp",
+        "size": 89028,
+        "sha256": "e9e91906bae945c8dfcf5abfcfe9896ba6fdfd3af7555f73f67785de9c91cfb4",
+        "reboot": true,
+        "cumulative": false,
+        "changelog": "Auto Nhận hỗ trợ trọn bộ Tiên Đồ (Thành Tựu, Tông Môn, Phi Thăng, Tiên Chức) + auto Tăng Cấp Thần Thạch; sửa chữ 'Hoạch Đắc' khi nhận vật phẩm thành 'Nhận được'."
       }
     ],
     "apkUrl": "https://drive.google.com/file/d/1-lBBRy-tgv6HXqNtsYu9HdPNZV_eSq_e/view?usp=drivesdk"
