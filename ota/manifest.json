@@ -119,19 +119,19 @@
     "apkUrl": "https://drive.google.com/file/d/1-lBBRy-tgv6HXqNtsYu9HdPNZV_eSq_e/view?usp=drivesdk"
   },
   "clean": {
-    "rev": 33,
-    "versionName": "vh_r33",
+    "rev": 34,
+    "versionName": "vh_r34",
     "minApkRev": 21,
     "apkReady": true,
     "forceApk": true,
     "maintenance": false,
     "deprecatedMsg": "Hiện tại APK này đã không còn được sử dụng. Vui lòng chờ khi có thông báo cập nhật mới!",
     "forcePatch": false,
-    "changelog": "Sửa toàn bộ icon sự kiện bị kéo giãn/bóp méo (Trúc Tiên Đài, Bảng Vấn Đỉnh, Chiến Tranh Tiên Minh, Đại Điện Tiên Minh, Đối chiến...) về đúng tỷ lệ gốc VN (ASTC 6x6) và bật preserveAspect + BestFit chống tràn chữ cho nút sự kiện.",
-    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_clean_vh_r33.vhp",
-    "patchSize": 2856676,
-    "patchSha256": "9ff17968607e1b13f3392d0275842af730f68eca17e5410a3451a09db497a0ef",
-    "reboot": false,
+    "changelog": "Sửa chữ 'Hoạch Đắc' khi nhận vật phẩm thành 'Nhận được' (bổ sung preload/ui/systemmsgtip_pak.ab chuẩn VN).",
+    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_clean_vh_r34.vhp",
+    "patchSize": 46756,
+    "patchSha256": "b2958df10e0b7798f617764195146b4b75d341dbd0703d9d57d27edb6232be7f",
+    "reboot": true,
     "patches": [
       {
         "rev": 25,
@@ -202,6 +202,16 @@
         "reboot": false,
         "cumulative": false,
         "changelog": "Sửa toàn bộ icon sự kiện bị kéo giãn/bóp méo (Trúc Tiên Đài, Bảng Vấn Đỉnh, Chiến Tranh Tiên Minh, Đại Điện Tiên Minh, Đối chiến...) về đúng tỷ lệ gốc VN (ASTC 6x6) và bật preserveAspect + BestFit chống tràn chữ cho nút sự kiện."
+      },
+      {
+        "rev": 34,
+        "versionName": "vh_r34",
+        "url": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_clean_vh_r34.vhp",
+        "size": 46756,
+        "sha256": "b2958df10e0b7798f617764195146b4b75d341dbd0703d9d57d27edb6232be7f",
+        "reboot": true,
+        "cumulative": false,
+        "changelog": "Sửa chữ 'Hoạch Đắc' khi nhận vật phẩm thành 'Nhận được' (bổ sung preload/ui/systemmsgtip_pak.ab chuẩn VN)."
       }
     ],
     "apkUrl": "https://drive.google.com/file/d/1dVcxY9PSbhgfbvevbrEjcciVazJgU76I/view?usp=drivesdk"
