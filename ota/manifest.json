@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "mod": {
-    "rev": 87,
-    "versionName": "v8.6",
+    "rev": 88,
+    "versionName": "v8.7",
     "minApkRev": 76,
     "apkReady": true,
     "forceApk": true,
     "maintenance": false,
     "deprecatedMsg": "Hiện tại APK này đã không còn được sử dụng. Vui lòng chờ khi có thông báo cập nhật mới!",
     "forcePatch": false,
-    "changelog": "Đổi nút <Chuyển đổi>, dịch Tiếng Việt Thông báo & màn hình đăng nhập.",
-    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v8.6.vhp",
-    "patchSize": 41524,
-    "patchSha256": "659acc02b00e39974f6bf1ebe1448e3847bd3df67fffac1e8aaa3cd24b0e8aba",
+    "changelog": "Dịch trọn bộ 115 bảng gameplay còn thiếu trong data.ab (Đạp Thiên Hành, Linh Mạch, Kỹ Năng, Cổ Bảo, Vật Phẩm...).",
+    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v8.7.vhp",
+    "patchSize": 13868756,
+    "patchSha256": "3726422ea625bc02ddb9fda2fdb0fd3759a6a6c21039fe91b06eda8aae6ecfce",
     "reboot": false,
     "patches": [
       {
@@ -64,6 +64,16 @@
         "reboot": false,
         "cumulative": false,
         "changelog": "Đổi nút <Chuyển đổi>, dịch Tiếng Việt Thông báo & màn hình đăng nhập."
+      },
+      {
+        "rev": 88,
+        "versionName": "v8.7",
+        "url": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v8.7.vhp",
+        "size": 13868756,
+        "sha256": "3726422ea625bc02ddb9fda2fdb0fd3759a6a6c21039fe91b06eda8aae6ecfce",
+        "reboot": false,
+        "cumulative": false,
+        "changelog": "Dịch trọn bộ 115 bảng gameplay còn thiếu trong data.ab (Đạp Thiên Hành, Linh Mạch, Kỹ Năng, Cổ Bảo, Vật Phẩm...)."
       }
     ],
     "apkUrl": "https://drive.google.com/file/d/1-lBBRy-tgv6HXqNtsYu9HdPNZV_eSq_e/view?usp=drivesdk"
