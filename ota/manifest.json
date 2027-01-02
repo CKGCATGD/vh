@@ -89,18 +89,18 @@
     "apkUrl": "https://drive.google.com/file/d/1-lBBRy-tgv6HXqNtsYu9HdPNZV_eSq_e/view?usp=drivesdk"
   },
   "clean": {
-    "rev": 32,
-    "versionName": "vh_r32",
+    "rev": 33,
+    "versionName": "vh_r33",
     "minApkRev": 21,
     "apkReady": true,
     "forceApk": true,
     "maintenance": false,
     "deprecatedMsg": "Hiện tại APK này đã không còn được sử dụng. Vui lòng chờ khi có thông báo cập nhật mới!",
     "forcePatch": false,
-    "changelog": "Dịch trọn bộ 115 bảng gameplay còn thiếu trong data.ab (Đạp Thiên Hành, Linh Mạch, Kỹ Năng, Cổ Bảo, Vật Phẩm...).",
-    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_clean_vh_r32.vhp",
-    "patchSize": 13840564,
-    "patchSha256": "e9eee80fb051bfbba7012cd3b003bb530cd83e6a7e83f1ebc04f9b6851c486e2",
+    "changelog": "Sửa toàn bộ icon sự kiện bị kéo giãn/bóp méo (Trúc Tiên Đài, Bảng Vấn Đỉnh, Chiến Tranh Tiên Minh, Đại Điện Tiên Minh, Đối chiến...) về đúng tỷ lệ gốc VN (ASTC 6x6) và bật preserveAspect + BestFit chống tràn chữ cho nút sự kiện.",
+    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_clean_vh_r33.vhp",
+    "patchSize": 2856676,
+    "patchSha256": "9ff17968607e1b13f3392d0275842af730f68eca17e5410a3451a09db497a0ef",
     "reboot": false,
     "patches": [
       {
@@ -162,6 +162,16 @@
         "reboot": false,
         "cumulative": false,
         "changelog": "Dịch trọn bộ 115 bảng gameplay còn thiếu trong data.ab (Đạp Thiên Hành, Linh Mạch, Kỹ Năng, Cổ Bảo, Vật Phẩm...)."
+      },
+      {
+        "rev": 33,
+        "versionName": "vh_r33",
+        "url": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_clean_vh_r33.vhp",
+        "size": 2856676,
+        "sha256": "9ff17968607e1b13f3392d0275842af730f68eca17e5410a3451a09db497a0ef",
+        "reboot": false,
+        "cumulative": false,
+        "changelog": "Sửa toàn bộ icon sự kiện bị kéo giãn/bóp méo (Trúc Tiên Đài, Bảng Vấn Đỉnh, Chiến Tranh Tiên Minh, Đại Điện Tiên Minh, Đối chiến...) về đúng tỷ lệ gốc VN (ASTC 6x6) và bật preserveAspect + BestFit chống tràn chữ cho nút sự kiện."
       }
     ],
     "apkUrl": "https://drive.google.com/file/d/1dVcxY9PSbhgfbvevbrEjcciVazJgU76I/view?usp=drivesdk"
