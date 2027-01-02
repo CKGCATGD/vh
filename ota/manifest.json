@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "mod": {
-    "rev": 86,
-    "versionName": "v8.5",
+    "rev": 87,
+    "versionName": "v8.6",
     "minApkRev": 76,
     "apkReady": true,
     "forceApk": true,
     "maintenance": false,
     "deprecatedMsg": "Hiện tại APK này đã không còn được sử dụng. Vui lòng chờ khi có thông báo cập nhật mới!",
     "forcePatch": false,
-    "changelog": "Sửa 61 chữ Hán-Việt (Khu/Ước/Túc/Thiết...), cách số, nút <Đổi Khu> & tab Thông báo.",
-    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v8.5.vhp",
-    "patchSize": 2782116,
-    "patchSha256": "36ee8057f2ef8af075abd990252f73cddac87e4a6b742cdac6f18cf757e59d1a",
-    "reboot": true,
+    "changelog": "Đổi nút <Chuyển đổi>, dịch Tiếng Việt Thông báo & màn hình đăng nhập.",
+    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v8.6.vhp",
+    "patchSize": 41524,
+    "patchSha256": "659acc02b00e39974f6bf1ebe1448e3847bd3df67fffac1e8aaa3cd24b0e8aba",
+    "reboot": false,
     "patches": [
       {
         "rev": 81,
@@ -54,6 +54,16 @@
         "reboot": true,
         "cumulative": false,
         "changelog": "Sửa 61 chữ Hán-Việt (Khu/Ước/Túc/Thiết...), cách số, nút <Đổi Khu> & tab Thông báo."
+      },
+      {
+        "rev": 87,
+        "versionName": "v8.6",
+        "url": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v8.6.vhp",
+        "size": 41524,
+        "sha256": "659acc02b00e39974f6bf1ebe1448e3847bd3df67fffac1e8aaa3cd24b0e8aba",
+        "reboot": false,
+        "cumulative": false,
+        "changelog": "Đổi nút <Chuyển đổi>, dịch Tiếng Việt Thông báo & màn hình đăng nhập."
       }
     ],
     "apkUrl": "https://drive.google.com/file/d/1-lBBRy-tgv6HXqNtsYu9HdPNZV_eSq_e/view?usp=drivesdk"
