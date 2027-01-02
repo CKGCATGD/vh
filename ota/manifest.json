@@ -69,19 +69,19 @@
     "apkUrl": "https://drive.google.com/file/d/1-lBBRy-tgv6HXqNtsYu9HdPNZV_eSq_e/view?usp=drivesdk"
   },
   "clean": {
-    "rev": 30,
-    "versionName": "vh_r30",
+    "rev": 31,
+    "versionName": "vh_r31",
     "minApkRev": 21,
     "apkReady": true,
     "forceApk": true,
     "maintenance": false,
     "deprecatedMsg": "Hiện tại APK này đã không còn được sử dụng. Vui lòng chờ khi có thông báo cập nhật mới!",
     "forcePatch": false,
-    "changelog": "Sửa 61 chữ Hán-Việt (Khu/Ước/Túc/Thiết...), cách số, nút chuyển khu & tab Thông báo.",
-    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_clean_vh_r30.vhp",
-    "patchSize": 2747908,
-    "patchSha256": "11554edb50f5f8df5488fcfbbea21fcfaaeaa5abb7d4f7fef48aa94366809bbf",
-    "reboot": true,
+    "changelog": "Đổi nút <Chuyển đổi>, dịch Tiếng Việt Thông báo & màn hình đăng nhập.",
+    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_clean_vh_r31.vhp",
+    "patchSize": 13623812,
+    "patchSha256": "5c1f35073b5bc3a4eb73d241c638365e8e0b47f859cdb8f32aec5e931c16ff83",
+    "reboot": false,
     "patches": [
       {
         "rev": 25,
@@ -122,6 +122,16 @@
         "reboot": true,
         "cumulative": false,
         "changelog": "Sửa 61 chữ Hán-Việt (Khu/Ước/Túc/Thiết...), cách số, nút chuyển khu & tab Thông báo."
+      },
+      {
+        "rev": 31,
+        "versionName": "vh_r31",
+        "url": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_clean_vh_r31.vhp",
+        "size": 13623812,
+        "sha256": "5c1f35073b5bc3a4eb73d241c638365e8e0b47f859cdb8f32aec5e931c16ff83",
+        "reboot": false,
+        "cumulative": false,
+        "changelog": "Đổi nút <Chuyển đổi>, dịch Tiếng Việt Thông báo & màn hình đăng nhập."
       }
     ],
     "apkUrl": "https://drive.google.com/file/d/1dVcxY9PSbhgfbvevbrEjcciVazJgU76I/view?usp=drivesdk"
