@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "mod": {
-    "rev": 88,
-    "versionName": "v8.7",
+    "rev": 89,
+    "versionName": "v8.8",
     "minApkRev": 76,
     "apkReady": true,
     "forceApk": true,
     "maintenance": false,
     "deprecatedMsg": "Hiện tại APK này đã không còn được sử dụng. Vui lòng chờ khi có thông báo cập nhật mới!",
     "forcePatch": false,
-    "changelog": "Dịch trọn bộ 115 bảng gameplay còn thiếu trong data.ab (Đạp Thiên Hành, Linh Mạch, Kỹ Năng, Cổ Bảo, Vật Phẩm...).",
-    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v8.7.vhp",
-    "patchSize": 13868756,
-    "patchSha256": "3726422ea625bc02ddb9fda2fdb0fd3759a6a6c21039fe91b06eda8aae6ecfce",
+    "changelog": "Sửa toàn bộ icon sự kiện bị kéo giãn/bóp méo (Trúc Tiên Đài, Bảng Vấn Đỉnh, Chiến Tranh Tiên Minh, Đại Điện Tiên Minh, Đối chiến...) về đúng tỷ lệ gốc VN (ASTC 6x6) và bật preserveAspect + BestFit chống tràn chữ cho nút sự kiện.",
+    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v8.8.vhp",
+    "patchSize": 2884884,
+    "patchSha256": "0114a06c27d083691720eda437c9e57faf990d7f68706300b4b5c3f54197a5b6",
     "reboot": false,
     "patches": [
       {
@@ -74,6 +74,16 @@
         "reboot": false,
         "cumulative": false,
         "changelog": "Dịch trọn bộ 115 bảng gameplay còn thiếu trong data.ab (Đạp Thiên Hành, Linh Mạch, Kỹ Năng, Cổ Bảo, Vật Phẩm...)."
+      },
+      {
+        "rev": 89,
+        "versionName": "v8.8",
+        "url": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v8.8.vhp",
+        "size": 2884884,
+        "sha256": "0114a06c27d083691720eda437c9e57faf990d7f68706300b4b5c3f54197a5b6",
+        "reboot": false,
+        "cumulative": false,
+        "changelog": "Sửa toàn bộ icon sự kiện bị kéo giãn/bóp méo (Trúc Tiên Đài, Bảng Vấn Đỉnh, Chiến Tranh Tiên Minh, Đại Điện Tiên Minh, Đối chiến...) về đúng tỷ lệ gốc VN (ASTC 6x6) và bật preserveAspect + BestFit chống tràn chữ cho nút sự kiện."
       }
     ],
     "apkUrl": "https://drive.google.com/file/d/1-lBBRy-tgv6HXqNtsYu9HdPNZV_eSq_e/view?usp=drivesdk"
