@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "mod": {
-    "rev": 90,
-    "versionName": "v8.9",
+    "rev": 91,
+    "versionName": "v9.0",
     "minApkRev": 76,
     "apkReady": true,
     "forceApk": true,
     "maintenance": false,
     "deprecatedMsg": "Hiện tại APK này đã không còn được sử dụng. Vui lòng chờ khi có thông báo cập nhật mới!",
     "forcePatch": false,
-    "changelog": "Thêm Tab Sự Kiện (5 tab) trên LunaCat Menu: nút 1 chạm 'Nhận Hết Đồ Free Ngay' + công tắc Auto định kỳ 60s + 4 nhóm độc lập (Điểm danh & Gói 0đ, Nhiệm vụ/Mốc/Chiến Lệnh Free, Phúc Lợi/Tiệm 0đ/7 Ngày, Quay Gacha Free). An toàn 100%, không tiêu Ngọc hay nạp.",
-    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v8.9.vhp",
-    "patchSize": 37236,
-    "patchSha256": "19f76a010a94b34c0beded6230bd5bf6ea8aa4a02818bb8798970a4d9198585e",
+    "changelog": "Phóng to toàn bộ giao diện LunaCat Menu (640x596) và Mini-Bar (636x50): 5 tab, nút bấm, công tắc gạt và cỡ chữ đều to, sắc nét, dễ đọc/chạm hơn (tự động co vừa mọi tỉ lệ màn hình).",
+    "patchUrl": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v9.0.vhp",
+    "patchSize": 37364,
+    "patchSha256": "ea6a0e3b798b188b14bb06e74925d3d17c3d4eb498e03f19d7ec6ff19f9020b0",
     "reboot": false,
     "patches": [
       {
@@ -94,6 +94,16 @@
         "reboot": false,
         "cumulative": false,
         "changelog": "Thêm Tab Sự Kiện (5 tab) trên LunaCat Menu: nút 1 chạm 'Nhận Hết Đồ Free Ngay' + công tắc Auto định kỳ 60s + 4 nhóm độc lập (Điểm danh & Gói 0đ, Nhiệm vụ/Mốc/Chiến Lệnh Free, Phúc Lợi/Tiệm 0đ/7 Ngày, Quay Gacha Free). An toàn 100%, không tiêu Ngọc hay nạp."
+      },
+      {
+        "rev": 91,
+        "versionName": "v9.0",
+        "url": "https://raw.githubusercontent.com/CKGCATGD/vh/main/ota/patches/vh_ota_mod_v9.0.vhp",
+        "size": 37364,
+        "sha256": "ea6a0e3b798b188b14bb06e74925d3d17c3d4eb498e03f19d7ec6ff19f9020b0",
+        "reboot": false,
+        "cumulative": false,
+        "changelog": "Phóng to toàn bộ giao diện LunaCat Menu (640x596) và Mini-Bar (636x50): 5 tab, nút bấm, công tắc gạt và cỡ chữ đều to, sắc nét, dễ đọc/chạm hơn (tự động co vừa mọi tỉ lệ màn hình)."
       }
     ],
     "apkUrl": "https://drive.google.com/file/d/1-lBBRy-tgv6HXqNtsYu9HdPNZV_eSq_e/view?usp=drivesdk"
